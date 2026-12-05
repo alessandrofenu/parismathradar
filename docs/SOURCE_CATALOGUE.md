@@ -1,6 +1,6 @@
 # Source catalogue — Paris mathematical events
 
-_Generated on 2026-12-05T04:28:22Z (`npm run catalogue`)._
+_Generated on 2026-12-05T14:31:19Z (`npm run catalogue`)._
 
 Reliability scale: official event page / official calendar → **very high**; department page → **high**; mailing list → **medium/high**; third-party aggregator → **medium**.
 Status is the result of the last automatic check (`ok`, `warning`, `error`, `stale` = reachable but not updated, `blocked` = anti-bot wall, `manual` = monitored but not machine-extractable, `never_run`).
@@ -29,7 +29,7 @@ Status is the result of the last automatic check (`ok`, `warning`, `error`, `sta
 | Indico CNRS — Institut de Mathématiques de Jussieu-Paris Rive Gauche, IMJ-PRG (`indico-237`) | IMJ-PRG | https://indico.math.cnrs.fr/category/237/ | https://indico.math.cnrs.fr/category/237/events.ics | Indico HTTP export API (JSON) incl. sub-categories | every 6 h | very high | ok | 0 | Sub-category names are used as series names. |
 | Mailing list gdt.top.imj-prg (Groupe de travail — Topologie Algébrique) (`list-gdt-top`) | IMJ-PRG | https://listes.services.cnrs.fr/wws/info/gdt.top.imj-prg | — | mailing list (subscribe manually) | — | medium/high | manual | — | — |
 | Mailing list sem-top.paris (Paris topology seminars) (`list-sem-top`) | IMJ-PRG | https://listes.services.cnrs.fr/wws/info/sem-top.paris | — | mailing list (subscribe manually; archive not public) | — | medium/high | manual | — | Created for the IMJ-PRG topology seminar and 'open to all topology seminars of the Paris region'. Announcements for topology afternoons/special days circulate there. |
-| Institut de Mathématique d'Orsay — Séminaires et événements (`imo-orsay`) | IMO / LMO | https://www.imo.universite-paris-saclay.fr/fr/activites/les-evenements-de-limo/ | — | HTML scraping (list cards + event detail pages) | every 12 h | very high | ok | 53 | Orsay plateau: count ~1 h from central Paris. |
+| Institut de Mathématique d'Orsay — Séminaires et événements (`imo-orsay`) | IMO / LMO | https://www.imo.universite-paris-saclay.fr/fr/activites/les-evenements-de-limo/ | — | HTML scraping (list cards + event detail pages) | every 12 h | very high | ok | 54 | Orsay plateau: count ~1 h from central Paris. |
 | IRIF — Théorie des graphes (`irif-adg`) | IRIF | https://www.irif.fr/seminaires/adg/index | https://www.irif.fr/_media/ical/adg.ics | ICS | every 12 h | very high | ok | 0 | — |
 | IRIF — Catégories supérieures, polygraphes et homotopie (`irif-cat`) | IRIF | https://www.irif.fr/seminaires/cat/index | https://www.irif.fr/_media/ical/cat.ics | ICS | every 12 h | very high | ok | 0 | — |
 | IRIF — Combinatoire énumérative et analytique (`irif-combi`) | IRIF | https://www.irif.fr/seminaires/combi/index | https://www.irif.fr/_media/ical/combi.ics | ICS | every 12 h | very high | ok | 0 | — |
@@ -52,9 +52,9 @@ Status is the result of the last automatic check (`ok`, `warning`, `error`, `sta
 | LAGA — Séminaire de l'équipe Systèmes Dynamiques (`laga-stesd`) | LAGA | https://www.math.univ-paris13.fr/accueil/equipes/sd/seminaire-de-lequipe-sd/ | https://www.math.univ-paris13.fr/applications/seminaires/ical/stesd.ics | HTML scraping of the seminar database listing (GET upcoming + POST current year) | every 12 h | very high | error | 1 | The ICS and RSS links on the page exist but have not been regenerated since June 2023 — do not subscribe to them. Speaker homepages are linked by the source. |
 | Indico CNRS — Laboratoire d'Analyse et de Mathématiques Appliquées (UPEC/UGE) (`indico-549`) | LAMA | https://indico.math.cnrs.fr/category/549/ | https://indico.math.cnrs.fr/category/549/events.ics | Indico HTTP export API (JSON) incl. sub-categories | every 6 h | very high | ok | 1 | Sub-category names are used as series names. |
 | Indico CNRS — Université d'Evry Val d'Essonne - LaMME (`indico-763`) | LaMME | https://indico.math.cnrs.fr/category/763/ | https://indico.math.cnrs.fr/category/763/events.ics | Indico HTTP export API (JSON) incl. sub-categories | every 6 h | very high | ok | 0 | Sub-category names are used as series names. |
-| LJLL — Séminaires (`ljll-seminaires`) | LJLL | https://www.ljll.fr/seminaires/ | — | blocked (anti-bot challenge) | probe daily | high | blocked | 0 | Same bot wall as LPSM. |
+| LJLL — Séminaires (`ljll-seminaires`) | LJLL | https://www.ljll.fr/seminaires/ | — | blocked (anti-bot challenge) | probe daily | high | error | 0 | Same bot wall as LPSM. |
 | Indico CNRS — Laboratoire de mathématiques de Versailles (LMV - UVSQ) (`indico-735`) | LMV | https://indico.math.cnrs.fr/category/735/ | https://indico.math.cnrs.fr/category/735/events.ics | Indico HTTP export API (JSON) incl. sub-categories | every 6 h | very high | ok | 0 | Sub-category names are used as series names. |
-| LPSM — Séminaires (`lpsm-seminaires`) | LPSM | https://www.lpsm.paris/seminaires/ | — | blocked (anti-bot challenge) | probe daily | high | blocked | 0 | Protected by an 'Anubis' proof-of-work bot wall; would need a headless browser. |
+| LPSM — Séminaires (`lpsm-seminaires`) | LPSM | https://www.lpsm.paris/seminaires/ | — | blocked (anti-bot challenge) | probe daily | high | error | 0 | Protected by an 'Anubis' proof-of-work bot wall; would need a headless browser. |
 | M2 Mathématiques fondamentales — Groupes de travail (`m2fonda-gt`) | M2 Maths fonda | https://master-math-fonda.imj-prg.fr/gt.html | — | HTML scraping (series discovery from the list of presentation PDFs) | daily | high | manual | 0 | Student working groups of the M2 (SU / UPC / USPN). Each group is a one-page PDF; sessions are organised among students by email/Discord and never published with dates, so only series are listed. |
 | Indico CNRS — Université Paris Descartes (5) - MAP5 (`indico-110`) | MAP5 | https://indico.math.cnrs.fr/category/110/ | https://indico.math.cnrs.fr/category/110/events.ics | Indico HTTP export API (JSON) incl. sub-categories | every 6 h | very high | ok | 0 | Sub-category names are used as series names. |
 | Indico CNRS — Université Paris Nanterre - Modal'X (`indico-689`) | Modal'X | https://indico.math.cnrs.fr/category/689/ | https://indico.math.cnrs.fr/category/689/events.ics | Indico HTTP export API (JSON) incl. sub-categories | every 6 h | very high | ok | 0 | Sub-category names are used as series names. |
@@ -349,7 +349,7 @@ Recurrence, weekday, time and location are only filled when the **official page 
 | Feed | URL | Kind | Last status | Items | Note |
 |---|---|---|---|---|---|
 | The Abel Prize | https://abelprize.no/rss.xml | prize | ok | 10 | — |
-| arXiv listings (math.AT, math.GT, math.AG, math.CT, math.KT, math.QA, math.CO, math.DS) | https://rss.arxiv.org/rss/math.AT+math.GT+math.AG+math.CT+math.KT+math.QA+math.CO+math.DS | arxiv | ok | 140 | — |
+| arXiv listings (math.AT, math.GT, math.AG, math.CT, math.KT, math.QA, math.CO, math.DS) | https://rss.arxiv.org/rss/math.AT+math.GT+math.AG+math.CT+math.KT+math.QA+math.CO+math.DS | arxiv | warning | 0 | No new/cross-listed entries (weekend or holiday listing?) |
 | CNRS Mathématiques (INSMI) | https://www.insmi.cnrs.fr/fr/rss.xml | institute | stale | 5 | Newest item 2022-09-16 — feed appears unmaintained |
 | IHES — Actualités | https://www.ihes.fr/feed/ | institute | ok | 10 | — |
 | Quanta Magazine — Mathematics | https://www.quantamagazine.org/mathematics/feed/ | news | ok | 5 | — |
